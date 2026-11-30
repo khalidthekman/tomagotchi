@@ -4,15 +4,31 @@
       <meta charset="utf-8" />
       <meta name="viewport" content="width=device-width,initial-scale=1" />
       <title>Pyogatchi</title>
+      <link rel="stylesheet" href="style.css">
       <link rel="stylesheet" href="https://pyscript.net/releases/2026.7.3/core.css">
       <script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
+      <style>
+          py-terminal {
+              display: block;
+              width: 400px;
+              height: 400px;
+              margin: 0 auto;
+              overflow: hidden;
+          }
+          py-terminal .xterm {
+              height: 100%;
+          }
+      </style>
   </head>
   <body>
-      <script type="py" terminal>
-      print("hi")
+      <script type="py" terminal worker>
+        import code
+        code.interact()
       </script>
-      <button>Change Character</button>
-      <button>Pet</button>
-      <button>Feed</button>
+      <div id="buttons">
+          <button>Change Character</button>
+          <button>Pet</button>
+          <button>Feed</button>
+      </div>
   </body>
 </html>
